@@ -234,7 +234,7 @@ export default function Landing() {
           </div>
           <div className={cn("flex items-center gap-4")}>
             <a
-              href="https://github.com/Yuvraj0208/secondplate"
+              href="https://github.com/sahilkhandekar2801/SecondPlate"
               target="_blank"
               rel="noreferrer"
               className="hover:text-foreground"
